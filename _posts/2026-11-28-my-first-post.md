@@ -11,6 +11,4 @@ I love to teach machines how to think.
  Deep learning is a technique that we use to train artificial neural networks. 
 
 
-## A heading
 
-Some text, and a [link](https://jekyllrb.com).
