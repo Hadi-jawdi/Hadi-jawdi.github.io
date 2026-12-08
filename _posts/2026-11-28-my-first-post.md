@@ -3,12 +3,9 @@ layout: post
 title: "How to teach machines to THINK?"
 ---
 
-I love to teach machines how to think.
+I love to teach machines to THINK.
 
- Currently, there are many techniques that scientists use for teaching machines to think.
- One of those techniquest that I am really interested in and eager to explore more is Deep Learning. 
-
- Deep learning is a technique that we use to train artificial neural networks. 
-
-
-
+ Currently, there are many techniques that scientists are using to teach machines. 
+ One of the techniques that I am really interested in to explore is Deep Learning. 
+ 
+ Through deep learning, we teach artificial neural networks to think, perhaps like human beings in the near future.

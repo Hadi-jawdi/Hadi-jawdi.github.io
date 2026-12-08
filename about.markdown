@@ -4,7 +4,7 @@ title: About
 permalink: /about/
 ---
 
-I love to teach mahcines how to THINK like US!
+<h5>I love to teach mahcines to THINK.</h5>
 
 ## My experience
 - **Azdoor** (2026): A real estate startup for Afghanistan. Our goal is to help people find houses, apartments, and other properties online for free.
@@ -12,4 +12,4 @@ I love to teach mahcines how to THINK like US!
 - **Vknow** (2025): An educational platform for Afghan students.
 
 
--[GitHub](https://github.com/hadi-jawdi)
+[GitHub](https://github.com/hadi-jawdi)
